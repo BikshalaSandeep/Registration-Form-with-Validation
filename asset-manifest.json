@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BikshalaSandeep/Registration-Form-with-Validation/static/css/main.59e2e36c.css",
+    "main.js": "/BikshalaSandeep/Registration-Form-with-Validation/static/js/main.05fb53a7.js",
+    "index.html": "/BikshalaSandeep/Registration-Form-with-Validation/index.html",
+    "main.59e2e36c.css.map": "/BikshalaSandeep/Registration-Form-with-Validation/static/css/main.59e2e36c.css.map",
+    "main.05fb53a7.js.map": "/BikshalaSandeep/Registration-Form-with-Validation/static/js/main.05fb53a7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59e2e36c.css",
+    "static/js/main.05fb53a7.js"
+  ]
+}
